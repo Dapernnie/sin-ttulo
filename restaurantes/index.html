@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mis Restaurantes</title>
+  <meta name="theme-color" content="#b4472b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="backBtn" class="icon-btn" aria-label="Volver" hidden>
+      <svg viewBox="0 0 24 24" width="24" height="24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <h1 id="title">Mis Restaurantes</h1>
+    <button id="menuBtn" class="icon-btn" aria-label="Copia de seguridad">
+      <svg viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="5" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="12" cy="19" r="1.8" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main id="view"></main>
+
+  <button id="fab" class="fab" aria-label="Añadir restaurante">
+    <svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+  </button>
+
+  <dialog id="menu" class="sheet">
+    <h2>Copia de seguridad</h2>
+    <p class="muted">Tus datos se guardan solo en este móvil. Exporta una copia de vez en cuando por si cambias de móvil o borras los datos del navegador.</p>
+    <button id="exportBtn" class="btn">Exportar copia (.json)</button>
+    <label class="btn btn-ghost">Importar copia
+      <input id="importInput" type="file" accept="application/json,.json" hidden>
+    </label>
+    <button class="btn btn-ghost" data-close>Cerrar</button>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
